@@ -133,7 +133,7 @@ export function Contact() {
             >
               <div className="flex items-center gap-3 mb-3">
                 <MapPin className="h-5 w-5 text-primary" />
-                <h4 className="font-medium text-foreground">Based in San Francisco</h4>
+                <h4 className="font-medium text-foreground">Based in Hanoi</h4>
               </div>
               <p className="text-muted-foreground text-sm">
                 Available for remote work and local collaborations.

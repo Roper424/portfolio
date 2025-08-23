@@ -462,8 +462,8 @@
                 "icon": "mail",
                 "title": "Email",
                 "subtitle": "Preferred method",
-                "value": "alex.chen@example.com",
-                "href": "mailto:alex.chen@example.com",
+                "value": "truongdq.dev@gmail.com",
+                "href": "mailto:truongdq.dev@gmail.com",
                 "color": "from-chart-1 to-chart-2"
             },
             {
@@ -471,7 +471,7 @@
                 "title": "Schedule Call",
                 "subtitle": "30 min consultation",
                 "value": "Book a meeting",
-                "href": "#",
+                "href": "#+84969069035",
                 "color": "from-chart-3 to-chart-4"
             },
             {
