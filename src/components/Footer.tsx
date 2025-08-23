@@ -101,7 +101,7 @@ export function Footer() {
           className="flex flex-col sm:flex-row items-center justify-between pt-8 border-t border-border/20 gap-4"
         >
           <div className="flex items-center gap-2 text-muted-foreground">
-            <span>© 2024 Alex Chen. Crafted with</span>
+            <span>© {new Date().getFullYear()} {name}. Crafted with</span>
             <Heart className="h-4 w-4 text-red-500 fill-current" />
             <span>and lots of coffee</span>
           </div>
