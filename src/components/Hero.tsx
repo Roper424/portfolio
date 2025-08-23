@@ -24,7 +24,7 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen overflow-hidden bg-gradient-to-br from-background via-accent/20 to-muted/30 mt-96 lg:mt-0">
+    <section className="relative min-h-screen overflow-hidden bg-gradient-to-br from-background via-accent/20 to-muted/30 mt-32 md:mt-28">
       {/* Animated background elements */}
       <div className="absolute inset-0">
         <motion.div
