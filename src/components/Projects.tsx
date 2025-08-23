@@ -5,107 +5,16 @@ import { Badge } from './ui/badge';
 import { Button } from './ui/button';
 import { ExternalLink, Github, ArrowRight } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
+import { projects_section } from 'data-json'
+
+const { filters, projects } = projects_section;
 
 export function Projects() {
   const [filter, setFilter] = useState('all');
-  const [hoveredProject, setHoveredProject] = useState(null);
+  const [hoveredProject, setHoveredProject] = useState<number | null>(null);
 
-  const filters = [
-    { id: 'all', label: 'All Projects' },
-    { id: 'web', label: 'Web Apps' },
-    { id: 'mobile', label: 'Mobile' },
-    { id: 'design', label: 'Design Systems' }
-  ];
-
-  const projects = [
-    {
-      id: 1,
-      title: "FinTech Dashboard",
-      category: "web",
-      description: "A comprehensive financial analytics platform with real-time data visualization and portfolio management features.",
-      image: "financial dashboard analytics",
-      technologies: ["React", "TypeScript", "D3.js", "Node.js", "PostgreSQL"],
-      stats: { users: "50K+", performance: "99.9%", growth: "+340%" },
-      year: "2024",
-      status: "Live",
-      demoUrl: "https://fintech-demo.example.com",
-      githubUrl: "https://github.com/alexchen/fintech-dashboard",
-      featured: true
-    },
-    {
-      id: 2,
-      title: "E-Learning Platform",
-      category: "web",
-      description: "Interactive learning platform with video streaming, progress tracking, and collaborative features for remote education.",
-      image: "online learning platform",
-      technologies: ["Next.js", "Prisma", "WebRTC", "AWS", "Stripe"],
-      stats: { users: "25K+", completion: "89%", satisfaction: "4.8/5" },
-      year: "2024",
-      status: "Live",
-      demoUrl: "https://elearning-demo.example.com",
-      githubUrl: "https://github.com/alexchen/elearning-platform",
-      featured: true
-    },
-    {
-      id: 3,
-      title: "Mobile Fitness App",
-      category: "mobile",
-      description: "Cross-platform fitness tracking app with AI-powered workout recommendations and social features.",
-      image: "fitness mobile app",
-      technologies: ["React Native", "Firebase", "TensorFlow", "Redux"],
-      stats: { downloads: "100K+", rating: "4.7/5", retention: "78%" },
-      year: "2023",
-      status: "Live",
-      demoUrl: "https://fitness-app.example.com",
-      githubUrl: "https://github.com/alexchen/fitness-app",
-      featured: false
-    },
-    {
-      id: 4,
-      title: "Design System Library",
-      category: "design",
-      description: "Comprehensive design system with 50+ components, built for scalability and accessibility across multiple platforms.",
-      image: "design system components",
-      technologies: ["Storybook", "Figma", "React", "Sass", "TypeScript"],
-      stats: { components: "50+", teams: "12", downloads: "10K+" },
-      year: "2023",
-      status: "Open Source",
-      demoUrl: "https://design-system.example.com",
-      githubUrl: "https://github.com/alexchen/design-system",
-      featured: false
-    },
-    {
-      id: 5,
-      title: "Real Estate Platform",
-      category: "web",
-      description: "Modern real estate marketplace with advanced search, virtual tours, and integrated mortgage calculator.",
-      image: "real estate platform",
-      technologies: ["Vue.js", "Python", "MapBox", "Elasticsearch"],
-      stats: { listings: "15K+", users: "30K+", conversion: "12%" },
-      year: "2023",
-      status: "Live",
-      demoUrl: "https://realestate-demo.example.com",
-      githubUrl: "https://github.com/alexchen/realestate-platform",
-      featured: false
-    },
-    {
-      id: 6,
-      title: "Healthcare Analytics",
-      category: "web",
-      description: "HIPAA-compliant healthcare analytics dashboard for hospitals to track patient outcomes and resource utilization.",
-      image: "healthcare analytics dashboard",
-      technologies: ["React", "Python", "TensorFlow", "PostgreSQL"],
-      stats: { hospitals: "25+", patients: "500K+", accuracy: "94%" },
-      year: "2022",
-      status: "Enterprise",
-      demoUrl: "#",
-      githubUrl: "#",
-      featured: false
-    }
-  ];
-
-  const filteredProjects = filter === 'all' 
-    ? projects 
+  const filteredProjects = filter === 'all'
+    ? projects
     : projects.filter(project => project.category === filter);
 
   const featuredProjects = projects.filter(project => project.featured);
@@ -146,7 +55,7 @@ export function Projects() {
           >
             Featured Projects
           </motion.h3>
-          
+
           <div className="grid lg:grid-cols-2 gap-8">
             {featuredProjects.map((project, index) => (
               <motion.div
@@ -167,10 +76,10 @@ export function Projects() {
                       className="w-full h-80 object-cover transition-transform duration-700 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                    
+
                     <motion.div
                       initial={{ opacity: 0, y: 20 }}
-                      animate={{ 
+                      animate={{
                         opacity: hoveredProject === project.id ? 1 : 0,
                         y: hoveredProject === project.id ? 0 : 20
                       }}
@@ -193,8 +102,8 @@ export function Projects() {
                       <Badge variant="secondary" className="bg-primary/10 text-primary">
                         {project.year}
                       </Badge>
-                      <Badge 
-                        variant="outline" 
+                      <Badge
+                        variant="outline"
                         className={`${project.status === 'Live' ? 'border-green-500 text-green-500' : 'border-blue-500 text-blue-500'}`}
                       >
                         {project.status}
@@ -239,11 +148,10 @@ export function Projects() {
             <button
               key={filterItem.id}
               onClick={() => setFilter(filterItem.id)}
-              className={`px-6 py-3 rounded-full transition-all duration-300 ${
-                filter === filterItem.id
-                  ? 'bg-primary text-primary-foreground shadow-lg'
-                  : 'bg-card text-muted-foreground hover:bg-accent hover:text-foreground'
-              }`}
+              className={`px-6 py-3 rounded-full transition-all duration-300 ${filter === filterItem.id
+                ? 'bg-primary text-primary-foreground shadow-lg'
+                : 'bg-card text-muted-foreground hover:bg-accent hover:text-foreground'
+                }`}
             >
               {filterItem.label}
             </button>
@@ -283,7 +191,7 @@ export function Projects() {
                       <h3 className="text-lg font-bold text-foreground">{project.title}</h3>
                       <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-primary group-hover:translate-x-1 transition-all duration-300" />
                     </div>
-                    
+
                     <p className="text-sm text-muted-foreground mb-4 line-clamp-2">
                       {project.description}
                     </p>
