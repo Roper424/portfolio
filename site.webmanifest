@@ -2,7 +2,7 @@
     "name": "Dao Quang Truong Portfolio",
     "short_name": "Portfolio",
     "description": "Portfolio website for Dao Quang Truong - Senior Developer. Projects, skills, contact, and more.",
-    "start_url": ".",
+    "start_url": "https://truongnat.github.io/portfolio",
     "icons": [
         {
             "src": "/android-chrome-192x192.png",
