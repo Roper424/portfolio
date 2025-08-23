@@ -482,6 +482,26 @@
                 "href": "tel:+15551234567",
                 "color": "from-chart-5 to-primary"
             }
+        ],
+        "socials": [
+            {
+                "icon": "github",
+                "label": "GitHub",
+                "href": "https://github.com/alexchen",
+                "color": "hover:bg-gray-900 hover:text-white"
+            },
+            {
+                "icon": "linkedin",
+                "label": "LinkedIn",
+                "href": "https://linkedin.com/in/alexchen",
+                "color": "hover:bg-blue-600 hover:text-white"
+            },
+            {
+                "icon": "mail",
+                "label": "Email",
+                "href": "mailto:alex.chen@example.com",
+                "color": "hover:bg-red-500 hover:text-white"
+            }
         ]
     }
 }

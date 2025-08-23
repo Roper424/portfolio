@@ -4,35 +4,25 @@ import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
 import { Github, Linkedin, Mail, MapPin, Phone, Send, Calendar } from 'lucide-react';
+import  { contact_section } from 'data-json';
+
+const mapIcons: Record<string, React.ComponentType<React.SVGProps<SVGSVGElement>>> = {
+  mail: Mail,
+  calendar: Calendar,
+  phone: Phone,
+  github: Github,
+  linkedin: Linkedin,
+}
+
+const getIcon = (name: string) => {
+  const Icon = mapIcons[name];
+  return Icon ? <Icon className="h-6 w-6" /> : null;
+};
+
+const { methods } = contact_section;
 
 export function Contact() {
-  const contactMethods = [
-    {
-      icon: <Mail className="h-6 w-6" />,
-      title: "Email",
-      subtitle: "Preferred method",
-      value: "alex.chen@example.com",
-      href: "mailto:alex.chen@example.com",
-      color: "from-chart-1 to-chart-2"
-    },
-    {
-      icon: <Calendar className="h-6 w-6" />,
-      title: "Schedule Call",
-      subtitle: "30 min consultation",
-      value: "Book a meeting",
-      href: "#",
-      color: "from-chart-3 to-chart-4"
-    },
-    {
-      icon: <Phone className="h-6 w-6" />,
-      title: "Phone",
-      subtitle: "Available 9-5 PST",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567",
-      color: "from-chart-5 to-primary"
-    }
-  ];
-
+  
   const socialLinks = [
     {
       icon: <Github className="h-6 w-6" />,
@@ -100,7 +90,7 @@ export function Contact() {
             <div>
               <h3 className="text-2xl font-bold text-foreground mb-6">Get in Touch</h3>
               <div className="space-y-4">
-                {contactMethods.map((method, index) => (
+                {methods.map((method, index) => (
                   <motion.a
                     key={index}
                     href={method.href}
@@ -115,7 +105,7 @@ export function Contact() {
                       <CardContent className="p-6">
                         <div className="flex items-center gap-4">
                           <div className={`w-12 h-12 bg-gradient-to-r ${method.color} rounded-xl flex items-center justify-center text-white`}>
-                            {method.icon}
+                            {getIcon(method.icon)}
                           </div>
                           <div>
                             <h4 className="font-medium text-foreground">{method.title}</h4>
