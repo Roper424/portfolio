@@ -39,7 +39,7 @@ export function Projects() {
             Selected
             <span className="text-primary block">Projects</span>
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl text-muted-foreground mx-auto leading-relaxed">
             A showcase of my recent work spanning web applications, mobile apps, and design systems
           </p>
         </motion.div>
