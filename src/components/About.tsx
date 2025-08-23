@@ -2,7 +2,7 @@ import { motion } from 'motion/react';
 import { Card, CardContent } from './ui/card';
 import { Badge } from './ui/badge';
 import { ImageWithFallback } from './figma/ImageWithFallback';
-import { about, name } from 'data-json'
+import { about_section, name } from 'data-json'
 
 export function About() {
   return (
@@ -47,12 +47,12 @@ export function About() {
               <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-chart-1/20 rounded-3xl transform rotate-3"></div>
               <div className="relative bg-card rounded-3xl p-8 shadow-xl">
                 <ImageWithFallback
-                  src={about.my_avatar}
+                  src={about_section.my_avatar}
                   alt={name}
                   className="w-full h-80 object-cover rounded-2xl mb-6"
                 />
                 <div className="grid grid-cols-2 gap-4">
-                  {about.stats.map((stat, index) => (
+                  {about_section.stats.map((stat, index) => (
                     <motion.div
                       key={index}
                       initial={{ opacity: 0, y: 20 }}
@@ -80,15 +80,15 @@ export function About() {
           >
             <div className="space-y-6">
               <p className="text-lg text-foreground leading-relaxed">
-                {about.about1}
+                {about_section.about1}
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                {about.about2}
+                {about_section.about2}
               </p>
             </div>
 
             <div className="flex flex-wrap gap-3">
-              {about.traits.map((trait, index) => (
+              {about_section.traits.map((trait, index) => (
                 <Badge key={index} variant="secondary" className="px-4 py-2 text-base">
                   {trait}
                 </Badge>
@@ -113,7 +113,7 @@ export function About() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            {about.values.map((value, index) => (
+            {about_section.values.map((value, index) => (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 30 }}

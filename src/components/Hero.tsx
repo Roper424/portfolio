@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { ArrowRight, Github, Linkedin, Mail, Download } from 'lucide-react';
 import { Button } from './ui/button';
 import { motion } from 'motion/react';
-import { hero } from 'data-json'
+import { hero_section } from 'data-json'
 import { cn } from './ui/utils';
 
 const colorsClass = ['bg-primary/10', 'bg-chart-1/10', 'bg-chart-2/10', 'bg-chart-3/10'];

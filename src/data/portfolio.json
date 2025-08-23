@@ -7,7 +7,7 @@
         "title": "Truong Dao Quang Portfolio",
         "description": "Welcome to my portfolio website ....."
     },
-    "hero": {
+    "hero_section": {
         "name1": "Truong",
         "name2": "Dao Quang",
         "desc1": " Crafting digital experiences that blend ",
