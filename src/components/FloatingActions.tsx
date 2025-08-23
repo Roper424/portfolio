@@ -28,13 +28,13 @@ export function FloatingActions() {
     {
       icon: Github,
       label: 'GitHub',
-      action: () => window.open('https://github.com', '_blank'),
+      action: () => window.open('https://github.com/truongnat', '_blank'),
       color: 'bg-gray-800 hover:bg-gray-900',
     },
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      action: () => window.open('https://linkedin.com', '_blank'),
+      action: () => window.open('https://linkedin.com/in/truongdq', '_blank'),
       color: 'bg-blue-600 hover:bg-blue-700',
     },
     {
