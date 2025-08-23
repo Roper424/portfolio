@@ -1,6 +1,6 @@
 import { motion } from 'motion/react';
 import { Heart, ArrowUp } from 'lucide-react';
-import { footer_section, email, location } from 'data-json'
+import { footer_section, email, location, logo, name } from 'data-json'
 
 const { links } = footer_section;
 export function Footer() {
@@ -32,9 +32,9 @@ export function Footer() {
           >
             <div className="flex items-center space-x-3">
               <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-lg">A</span>
+                <span className="text-primary-foreground font-bold text-lg">{logo}</span>
               </div>
-              <span className="text-xl font-bold text-foreground">Alex Chen</span>
+              <span className="text-xl font-bold text-foreground">{name}</span>
             </div>
             <p className="text-muted-foreground leading-relaxed">
               Creating digital experiences that blend aesthetic beauty with functional excellence.
