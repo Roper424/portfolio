@@ -1,6 +1,8 @@
 import { motion } from 'motion/react';
 import { Heart, ArrowUp } from 'lucide-react';
+import { footer_section, email, location } from 'data-json'
 
+const { links } = footer_section;
 export function Footer() {
   const scrollToTop = () => {
     window.scrollTo({
@@ -8,13 +10,6 @@ export function Footer() {
       behavior: 'smooth'
     });
   };
-
-  const footerLinks = [
-    { href: '#about', label: 'About' },
-    { href: '#skills', label: 'Skills' },
-    { href: '#projects', label: 'Projects' },
-    { href: '#contact', label: 'Contact' },
-  ];
 
   return (
     <footer className="relative bg-gradient-to-br from-background via-muted/10 to-accent/20 border-t border-border/20">
@@ -42,7 +37,7 @@ export function Footer() {
               <span className="text-xl font-bold text-foreground">Alex Chen</span>
             </div>
             <p className="text-muted-foreground leading-relaxed">
-              Creating digital experiences that blend aesthetic beauty with functional excellence. 
+              Creating digital experiences that blend aesthetic beauty with functional excellence.
               Let's build something amazing together.
             </p>
           </motion.div>
@@ -57,7 +52,7 @@ export function Footer() {
           >
             <h3 className="text-lg font-bold text-foreground">Quick Links</h3>
             <nav className="flex flex-col space-y-3">
-              {footerLinks.map((link, index) => (
+              {links.map((link, index) => (
                 <motion.a
                   key={link.href}
                   href={link.href}
@@ -85,10 +80,10 @@ export function Footer() {
             <h3 className="text-lg font-bold text-foreground">Get in Touch</h3>
             <div className="space-y-3">
               <p className="text-muted-foreground">
-                <span className="text-foreground font-medium">Email:</span> alex.chen@example.com
+                <span className="text-foreground font-medium">Email:</span> {email}
               </p>
               <p className="text-muted-foreground">
-                <span className="text-foreground font-medium">Location:</span> San Francisco, CA
+                <span className="text-foreground font-medium">Location:</span> {location}
               </p>
               <p className="text-muted-foreground">
                 <span className="text-foreground font-medium">Availability:</span> Open for new projects
