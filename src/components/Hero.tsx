@@ -71,17 +71,17 @@ export function Hero() {
 
                 <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-none">
                   <span className="block text-foreground">
-                    {hero.name1}
+                    {hero_section.name1}
                   </span>
                   <span className="block text-primary font-extralight">
-                    {hero.name2}
+                    {hero_section.name2}
                   </span>
                 </h1>
 
                 <p className="text-xl sm:text-2xl lg:text-3xl text-muted-foreground max-w-2xl leading-relaxed">
-                  {hero.desc1}
-                  <span className="text-primary font-medium">{hero.desc2}</span> with {" "}
-                  <span className="text-chart-1 font-medium">{hero.desc3}</span>
+                  {hero_section.desc1}
+                  <span className="text-primary font-medium">{hero_section.desc2}</span> with {" "}
+                  <span className="text-chart-1 font-medium">{hero_section.desc3}</span>
                 </p>
               </motion.div>
 
@@ -113,10 +113,10 @@ export function Hero() {
                 <div>
                   <h3 className="text-lg font-medium text-foreground mb-3">Currently</h3>
                   <p className="text-muted-foreground">
-                    {hero.role} at <span className="text-primary">{hero.company}</span>
+                    {hero_section.role} at <span className="text-primary">{hero_section.company}</span>
                   </p>
                   <p className="text-muted-foreground mt-2">
-                    {hero.desc_for_company}
+                    {hero_section.desc_for_company}
                   </p>
                 </div>
 
@@ -124,7 +124,7 @@ export function Hero() {
                   <h3 className="text-lg font-medium text-foreground mb-3">Specializing In</h3>
                   <div className="flex flex-wrap gap-2">
                     {
-                      hero.specializing.map((skill, idx) => (
+                      hero_section.specializing.map((skill, idx) => (
                         <span key={idx} className={cn("px-3 py-1 text-primary rounded-full text-sm", getColorClass(idx))}>{skill}</span>
                       ))
                     }
@@ -134,13 +134,13 @@ export function Hero() {
                 <div>
                   <h3 className="text-lg font-medium text-foreground mb-3">Connect</h3>
                   <div className="flex gap-3">
-                    <a href={hero.socials.github} className="w-10 h-10 bg-primary/10 hover:bg-primary hover:text-primary-foreground text-primary rounded-full flex items-center justify-center transition-all duration-300">
+                    <a href={hero_section.socials.github} className="w-10 h-10 bg-primary/10 hover:bg-primary hover:text-primary-foreground text-primary rounded-full flex items-center justify-center transition-all duration-300">
                       <Github className="h-5 w-5" />
                     </a>
-                    <a href={hero.socials.linkedin} className="w-10 h-10 bg-chart-1/10 hover:bg-chart-1 hover:text-white text-chart-1 rounded-full flex items-center justify-center transition-all duration-300">
+                    <a href={hero_section.socials.linkedin} className="w-10 h-10 bg-chart-1/10 hover:bg-chart-1 hover:text-white text-chart-1 rounded-full flex items-center justify-center transition-all duration-300">
                       <Linkedin className="h-5 w-5" />
                     </a>
-                    <a href={hero.socials.email} className="w-10 h-10 bg-chart-2/10 hover:bg-chart-2 hover:text-white text-chart-2 rounded-full flex items-center justify-center transition-all duration-300">
+                    <a href={hero_section.socials.email} className="w-10 h-10 bg-chart-2/10 hover:bg-chart-2 hover:text-white text-chart-2 rounded-full flex items-center justify-center transition-all duration-300">
                       <Mail className="h-5 w-5" />
                     </a>
                   </div>
@@ -153,7 +153,7 @@ export function Hero() {
                 transition={{ duration: 0.8, delay: 0.7 }}
                 className="text-center space-y-2"
               >
-                <div className="text-3xl font-bold text-primary">{hero.experience}</div>
+                <div className="text-3xl font-bold text-primary">{hero_section.experience}</div>
                 <div className="text-muted-foreground">Years Experience</div>
               </motion.div>
             </div>
