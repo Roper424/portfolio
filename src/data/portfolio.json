@@ -455,5 +455,33 @@
                 "featured": false
             }
         ]
+    },
+    "contact_section": {
+        "methods": [
+            {
+                "icon": "mail",
+                "title": "Email",
+                "subtitle": "Preferred method",
+                "value": "alex.chen@example.com",
+                "href": "mailto:alex.chen@example.com",
+                "color": "from-chart-1 to-chart-2"
+            },
+            {
+                "icon": "calendar",
+                "title": "Schedule Call",
+                "subtitle": "30 min consultation",
+                "value": "Book a meeting",
+                "href": "#",
+                "color": "from-chart-3 to-chart-4"
+            },
+            {
+                "icon": "phone",
+                "title": "Phone",
+                "subtitle": "Available 9-5 PST",
+                "value": "+1 (555) 123-4567",
+                "href": "tel:+15551234567",
+                "color": "from-chart-5 to-primary"
+            }
+        ]
     }
 }
