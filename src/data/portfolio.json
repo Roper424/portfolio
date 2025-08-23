@@ -471,15 +471,15 @@
                 "title": "Schedule Call",
                 "subtitle": "30 min consultation",
                 "value": "Book a meeting",
-                "href": "#+84969069035",
+                "href": "https://calendly.com/truongdq/30min",
                 "color": "from-chart-3 to-chart-4"
             },
             {
                 "icon": "phone",
                 "title": "Phone",
                 "subtitle": "Available 9-5 PST",
-                "value": "+1 (555) 123-4567",
-                "href": "tel:+15551234567",
+                "value": "+84 969 069 035",
+                "href": "tel:+84969069035",
                 "color": "from-chart-5 to-primary"
             }
         ],
@@ -487,19 +487,19 @@
             {
                 "icon": "github",
                 "label": "GitHub",
-                "href": "https://github.com/alexchen",
+                "href": "https://github.com/truongnat",
                 "color": "hover:bg-gray-900 hover:text-white"
             },
             {
                 "icon": "linkedin",
                 "label": "LinkedIn",
-                "href": "https://linkedin.com/in/alexchen",
+                "href": "https://linkedin.com/in/truongdq",
                 "color": "hover:bg-blue-600 hover:text-white"
             },
             {
                 "icon": "mail",
                 "label": "Email",
-                "href": "mailto:alex.chen@example.com",
+                "href": "mailto:truongdq.dev@gmail.com",
                 "color": "hover:bg-red-500 hover:text-white"
             }
         ]
