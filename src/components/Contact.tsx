@@ -4,7 +4,7 @@ import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
 import { Github, Linkedin, Mail, MapPin, Phone, Send, Calendar } from 'lucide-react';
-import  { contact_section } from 'data-json';
+import { contact_section } from 'data-json';
 
 const mapIcons: Record<string, React.ComponentType<React.SVGProps<SVGSVGElement>>> = {
   mail: Mail,
@@ -19,30 +19,9 @@ const getIcon = (name: string) => {
   return Icon ? <Icon className="h-6 w-6" /> : null;
 };
 
-const { methods } = contact_section;
+const { methods, socials } = contact_section;
 
 export function Contact() {
-  
-  const socialLinks = [
-    {
-      icon: <Github className="h-6 w-6" />,
-      label: "GitHub",
-      href: "https://github.com/alexchen",
-      color: "hover:bg-gray-900 hover:text-white"
-    },
-    {
-      icon: <Linkedin className="h-6 w-6" />,
-      label: "LinkedIn",
-      href: "https://linkedin.com/in/alexchen",
-      color: "hover:bg-blue-600 hover:text-white"
-    },
-    {
-      icon: <Mail className="h-6 w-6" />,
-      label: "Email",
-      href: "mailto:alex.chen@example.com",
-      color: "hover:bg-red-500 hover:text-white"
-    }
-  ];
 
   return (
     <section id="contact" className="py-32 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-muted/20 to-background relative overflow-hidden">
@@ -73,7 +52,7 @@ export function Contact() {
             <span className="text-primary block">Something Amazing</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Ready to bring your vision to life? I'm always excited to work on new projects 
+            Ready to bring your vision to life? I'm always excited to work on new projects
             and collaborate with fellow creators.
           </p>
         </motion.div>
@@ -124,7 +103,7 @@ export function Contact() {
             <div>
               <h3 className="text-xl font-bold text-foreground mb-4">Follow My Journey</h3>
               <div className="flex gap-3">
-                {socialLinks.map((link, index) => (
+                {socials.map((link, index) => (
                   <motion.a
                     key={index}
                     href={link.href}
@@ -138,7 +117,7 @@ export function Contact() {
                     whileTap={{ scale: 0.95 }}
                     className={`w-12 h-12 bg-card border border-border rounded-xl flex items-center justify-center text-muted-foreground transition-all duration-300 ${link.color}`}
                   >
-                    {link.icon}
+                    {getIcon(link.icon)}
                   </motion.a>
                 ))}
               </div>
@@ -157,7 +136,7 @@ export function Contact() {
                 <h4 className="font-medium text-foreground">Based in San Francisco</h4>
               </div>
               <p className="text-muted-foreground text-sm">
-                Available for remote work and local collaborations. 
+                Available for remote work and local collaborations.
                 Open to traveling for the right projects.
               </p>
             </motion.div>
@@ -186,9 +165,9 @@ export function Contact() {
                       <label htmlFor="firstName" className="text-sm font-medium text-foreground">
                         First Name *
                       </label>
-                      <Input 
-                        id="firstName" 
-                        placeholder="John" 
+                      <Input
+                        id="firstName"
+                        placeholder="John"
                         className="bg-input-background border-0 focus:ring-2 focus:ring-primary/20"
                       />
                     </div>
@@ -196,9 +175,9 @@ export function Contact() {
                       <label htmlFor="lastName" className="text-sm font-medium text-foreground">
                         Last Name *
                       </label>
-                      <Input 
-                        id="lastName" 
-                        placeholder="Doe" 
+                      <Input
+                        id="lastName"
+                        placeholder="Doe"
                         className="bg-input-background border-0 focus:ring-2 focus:ring-primary/20"
                       />
                     </div>
@@ -208,10 +187,10 @@ export function Contact() {
                     <label htmlFor="email" className="text-sm font-medium text-foreground">
                       Email Address *
                     </label>
-                    <Input 
-                      id="email" 
-                      type="email" 
-                      placeholder="john@example.com" 
+                    <Input
+                      id="email"
+                      type="email"
+                      placeholder="john@example.com"
                       className="bg-input-background border-0 focus:ring-2 focus:ring-primary/20"
                     />
                   </div>
@@ -220,9 +199,9 @@ export function Contact() {
                     <label htmlFor="subject" className="text-sm font-medium text-foreground">
                       Project Type
                     </label>
-                    <Input 
-                      id="subject" 
-                      placeholder="Web Development, Mobile App, Design System..." 
+                    <Input
+                      id="subject"
+                      placeholder="Web Development, Mobile App, Design System..."
                       className="bg-input-background border-0 focus:ring-2 focus:ring-primary/20"
                     />
                   </div>
@@ -231,9 +210,9 @@ export function Contact() {
                     <label htmlFor="budget" className="text-sm font-medium text-foreground">
                       Budget Range
                     </label>
-                    <Input 
-                      id="budget" 
-                      placeholder="$5K - $10K, $10K - $25K, $25K+" 
+                    <Input
+                      id="budget"
+                      placeholder="$5K - $10K, $10K - $25K, $25K+"
                       className="bg-input-background border-0 focus:ring-2 focus:ring-primary/20"
                     />
                   </div>
@@ -242,8 +221,8 @@ export function Contact() {
                     <label htmlFor="message" className="text-sm font-medium text-foreground">
                       Project Details *
                     </label>
-                    <Textarea 
-                      id="message" 
+                    <Textarea
+                      id="message"
                       placeholder="Tell me about your project, timeline, and any specific requirements..."
                       className="min-h-[150px] bg-input-background border-0 focus:ring-2 focus:ring-primary/20 resize-none"
                     />
@@ -253,8 +232,8 @@ export function Contact() {
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                   >
-                    <Button 
-                      type="submit" 
+                    <Button
+                      type="submit"
                       size="lg"
                       className="w-full bg-primary hover:bg-primary/90 text-primary-foreground py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
                     >
