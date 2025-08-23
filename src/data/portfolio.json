@@ -1,310 +1,459 @@
 {
-  "name": "Truong Dao Quang",
-  "logo": "T.T",
-  "age": 25,
-  "email": "truongdq.dev@gmail.com",
-  "loading_screen": {
-    "title": "Truong Dao Quang Portfolio",
-    "description": "Welcome to my portfolio website ....."
-  },
-  "hero": {
-    "name1": "Truong",
-    "name2": "Dao Quang",
-    "desc1": " Crafting digital experiences that blend ",
-    "desc2": "aesthetic beauty",
-    "desc3": "functional excellence",
-    "role": "Senior Full-Stack Developer",
-    "company": "TechCorp",
-    "desc_for_company": "Building the future of digital experiences",
-    "specializing": ["React", "Node.js", "TypeScript", "Design Systems"],
-    "socials": {
-      "github": "https://github.com/truongnat",
-      "linkedin": "https://linkedin.com/truongnat",
-      "email": "mailto:truongdq.dev@gmail.com"
+    "name": "Truong Dao Quang",
+    "logo": "T.T",
+    "age": 25,
+    "email": "truongdq.dev@gmail.com",
+    "loading_screen": {
+        "title": "Truong Dao Quang Portfolio",
+        "description": "Welcome to my portfolio website ....."
     },
-    "experience": "5+"
-  },
-  "about": {
-    "my_avatar": "/my-avatar.jpg",
-    "stats": [
-      {
-        "label": "Projects Delivered",
-        "value": "50+",
-        "color": "text-chart-1"
-      },
-      { "label": "Happy Clients", "value": "30+", "color": "text-chart-2" },
-      { "label": "Years Experience", "value": "5+", "color": "text-chart-3" },
-      { "label": "Technologies", "value": "10+", "color": "text-chart-4" }
-    ],
-    "about1": "With over 5 years of experience in web development, I have honed my skills in both front-end and back-end technologies. My journey has taken me through various industries, allowing me to adapt and thrive in different environments.",
-    "about2": "I specialize in creating seamless user experiences, leveraging my expertise in React, Node.js, and TypeScript. My approach combines technical proficiency with a keen eye for design, ensuring that every project I undertake is not only functional but also visually appealing.",
-    "traits": [
-      "Problem Solver",
-      "Team Player",
-      "Innovation Driven",
-      "User Focused"
-    ],
-    "values": [
-      {
-        "title": "Design Thinking",
-        "description": "Every solution starts with understanding the user's needs and creating intuitive experiences.",
-        "icon": "🎨"
-      },
-      {
-        "title": "Technical Excellence",
-        "description": "Writing clean, scalable code that stands the test of time and performs at scale.",
-        "icon": "⚡"
-      },
-      {
-        "title": "Continuous Learning",
-        "description": "Staying ahead of technology trends and constantly evolving my skill set.",
-        "icon": "🚀"
-      }
-    ]
-  },
-  "skills": {
-    "categories": {
-      "frontend": {
-        "title": "Frontend Development",
-        "color": "from-chart-1 to-chart-2",
-        "skills": [
-          {
-            "name": "React",
-            "experience": "3+ years",
-            "level": "Expert",
-            "icon": "⚛️"
-          },
-          {
-            "name": "Next.js",
-            "experience": "3+ years",
-            "level": "Advanced",
-            "icon": "▲"
-          },
-          {
-            "name": "TypeScript",
-            "experience": "3+ years",
-            "level": "Expert",
-            "icon": "📘"
-          },
-          {
-            "name": "Tailwind CSS",
-            "experience": "2+ years",
-            "level": "Advanced",
-            "icon": "🎨"
-          },
-          {
-            "name": "Vue.js",
-            "experience": "2+ years",
-            "level": "Intermediate",
-            "icon": "💚"
-          },
-          {
-            "name": "Three.js",
-            "experience": "1+ years",
-            "level": "Intermediate",
-            "icon": "🎯"
-          }
-        ]
-      },
-      "backend": {
-        "title": "Backend Development",
-        "color": "from-chart-3 to-chart-4",
-        "skills": [
-          {
-            "name": "Node.js",
-            "experience": "2+ years",
-            "level": "Expert",
-            "icon": "🟢"
-          },
-          {
-            "name": "Python",
-            "experience": "1+ years",
-            "level": "Advanced",
-            "icon": "🐍"
-          },
-          {
-            "name": "PostgreSQL",
-            "experience": "2+ years",
-            "level": "Advanced",
-            "icon": "🐘"
-          },
-          {
-            "name": "MongoDB",
-            "experience": "2+ years",
-            "level": "Intermediate",
-            "icon": "🍃"
-          },
-          {
-            "name": "GraphQL",
-            "experience": "2+ years",
-            "level": "Intermediate",
-            "icon": "◈"
-          },
-          {
-            "name": "Redis",
-            "experience": "1+ years",
-            "level": "Advanced",
-            "icon": "🔴"
-          }
-        ]
-      },
-      "devops": {
-        "title": "DevOps & Cloud",
-        "color": "from-chart-5 to-primary",
-        "skills": [
-          {
-            "name": "Docker",
-            "experience": "2+ years",
-            "level": "Advanced",
-            "icon": "🐳"
-          },
-          {
-            "name": "AWS",
-            "experience": "2+ years",
-            "level": "Advanced",
-            "icon": "☁️"
-          },
-          {
-            "name": "Kubernetes",
-            "experience": "2+ years",
-            "level": "Intermediate",
-            "icon": "⚙️"
-          },
-          {
-            "name": "CI/CD",
-            "experience": "3+ years",
-            "level": "Advanced",
-            "icon": "🔄"
-          },
-          {
-            "name": "Terraform",
-            "experience": "1+ years",
-            "level": "Beginner",
-            "icon": "🏗️"
-          },
-          {
-            "name": "Git",
-            "experience": "4+ years",
-            "level": "Expert",
-            "icon": "🌿"
-          }
-        ]
-      },
-      "design": {
-        "title": "Design & UX",
-        "color": "from-primary to-chart-1",
-        "skills": [
-          {
-            "name": "Figma",
-            "experience": "4+ years",
-            "level": "Advanced",
-            "icon": "🎨"
-          },
-          {
-            "name": "Prototyping",
-            "experience": "4+ years",
-            "level": "Advanced",
-            "icon": "🔧"
-          },
-          {
-            "name": "User Research",
-            "experience": "2+ years",
-            "level": "Intermediate",
-            "icon": "🔍"
-          },
-          {
-            "name": "Design Systems",
-            "experience": "3+ years",
-            "level": "Advanced",
-            "icon": "📐"
-          },
-          {
-            "name": "Animation",
-            "experience": "2+ years",
-            "level": "Intermediate",
-            "icon": "✨"
-          }
-        ]
-      }
+    "hero": {
+        "name1": "Truong",
+        "name2": "Dao Quang",
+        "desc1": " Crafting digital experiences that blend ",
+        "desc2": "aesthetic beauty",
+        "desc3": "functional excellence",
+        "role": "Senior Full-Stack Developer",
+        "company": "TechCorp",
+        "desc_for_company": "Building the future of digital experiences",
+        "specializing": ["React", "Node.js", "TypeScript", "Design Systems"],
+        "socials": {
+            "github": "https://github.com/truongnat",
+            "linkedin": "https://linkedin.com/truongnat",
+            "email": "mailto:truongdq.dev@gmail.com"
+        },
+        "experience": "5+"
     },
-    "tools": [
-      { "name": "VS Code", "category": "Editor" },
-      { "name": "Git", "category": "Version Control" },
-      { "name": "Docker", "category": "Containerization" },
-      { "name": "Figma", "category": "Design" },
-      { "name": "Postman", "category": "API Testing" },
-      { "name": "Jest", "category": "Testing" },
-      { "name": "Cypress", "category": "E2E Testing" },
-      { "name": "Webpack", "category": "Build Tools" },
-      { "name": "Vite", "category": "Build Tools" },
-      { "name": "Prisma", "category": "ORM" },
-      { "name": "Stripe", "category": "Payments" },
-      { "name": "Auth0", "category": "Authentication" }
-    ],
-    "certifications": [
-      {
-        "title": "AWS Certified Solutions Architect",
-        "provider": "Amazon Web Services",
-        "date": "2024",
-        "level": "Professional",
-        "description": "Advanced cloud architecture and solution design on AWS platform",
-        "icon": "☁️",
-        "color": "from-orange-500 to-yellow-500",
-        "verificationUrl": "#"
-      },
-      {
-        "title": "Google Cloud Professional",
-        "provider": "Google Cloud",
-        "date": "2023",
-        "level": "Professional",
-        "description": "Enterprise-grade cloud solutions and infrastructure management",
-        "icon": "🌩️",
-        "color": "from-blue-500 to-cyan-500",
-        "verificationUrl": "#"
-      },
-      {
-        "title": "Certified Kubernetes Administrator",
-        "provider": "Cloud Native Computing Foundation",
-        "date": "2023",
-        "level": "Professional",
-        "description": "Container orchestration and cluster management expertise",
-        "icon": "⚙️",
-        "color": "from-purple-500 to-indigo-500",
-        "verificationUrl": "#"
-      },
-      {
-        "title": "Meta React Specialist",
-        "provider": "Meta (Facebook)",
-        "date": "2024",
-        "level": "Advanced",
-        "description": "Advanced React development patterns and best practices",
-        "icon": "⚛️",
-        "color": "from-cyan-500 to-blue-500",
-        "verificationUrl": "#"
-      }
-    ],
-    "learningGoals": [
-      {
-        "title": "Machine Learning with TensorFlow",
-        "progress": 75,
-        "provider": "Google AI",
-        "estimatedCompletion": "Q2 2024",
-        "icon": "🤖"
-      },
-      {
-        "title": "Advanced System Design",
-        "progress": 45,
-        "provider": "Coursera",
-        "estimatedCompletion": "Q3 2024",
-        "icon": "🏗️"
-      },
-      {
-        "title": "Web3 & Blockchain Development",
-        "progress": 30,
-        "provider": "Ethereum Foundation",
-        "estimatedCompletion": "Q4 2024",
-        "icon": "⛓️"
-      }
-    ]
-  }
+    "about_section": {
+        "my_avatar": "/my-avatar.jpg",
+        "stats": [
+            {
+                "label": "Projects Delivered",
+                "value": "50+",
+                "color": "text-chart-1"
+            },
+            {
+                "label": "Happy Clients",
+                "value": "30+",
+                "color": "text-chart-2"
+            },
+            {
+                "label": "Years Experience",
+                "value": "5+",
+                "color": "text-chart-3"
+            },
+            { "label": "Technologies", "value": "10+", "color": "text-chart-4" }
+        ],
+        "about1": "With over 5 years of experience in web development, I have honed my skills in both front-end and back-end technologies. My journey has taken me through various industries, allowing me to adapt and thrive in different environments.",
+        "about2": "I specialize in creating seamless user experiences, leveraging my expertise in React, Node.js, and TypeScript. My approach combines technical proficiency with a keen eye for design, ensuring that every project I undertake is not only functional but also visually appealing.",
+        "traits": [
+            "Problem Solver",
+            "Team Player",
+            "Innovation Driven",
+            "User Focused"
+        ],
+        "values": [
+            {
+                "title": "Design Thinking",
+                "description": "Every solution starts with understanding the user's needs and creating intuitive experiences.",
+                "icon": "🎨"
+            },
+            {
+                "title": "Technical Excellence",
+                "description": "Writing clean, scalable code that stands the test of time and performs at scale.",
+                "icon": "⚡"
+            },
+            {
+                "title": "Continuous Learning",
+                "description": "Staying ahead of technology trends and constantly evolving my skill set.",
+                "icon": "🚀"
+            }
+        ]
+    },
+    "skills_section": {
+        "categories": {
+            "frontend": {
+                "title": "Frontend Development",
+                "color": "from-chart-1 to-chart-2",
+                "skills": [
+                    {
+                        "name": "React",
+                        "experience": "3+ years",
+                        "level": "Expert",
+                        "icon": "⚛️"
+                    },
+                    {
+                        "name": "Next.js",
+                        "experience": "3+ years",
+                        "level": "Advanced",
+                        "icon": "▲"
+                    },
+                    {
+                        "name": "TypeScript",
+                        "experience": "3+ years",
+                        "level": "Expert",
+                        "icon": "📘"
+                    },
+                    {
+                        "name": "Tailwind CSS",
+                        "experience": "2+ years",
+                        "level": "Advanced",
+                        "icon": "🎨"
+                    },
+                    {
+                        "name": "Vue.js",
+                        "experience": "2+ years",
+                        "level": "Intermediate",
+                        "icon": "💚"
+                    },
+                    {
+                        "name": "Three.js",
+                        "experience": "1+ years",
+                        "level": "Intermediate",
+                        "icon": "🎯"
+                    }
+                ]
+            },
+            "backend": {
+                "title": "Backend Development",
+                "color": "from-chart-3 to-chart-4",
+                "skills": [
+                    {
+                        "name": "Node.js",
+                        "experience": "2+ years",
+                        "level": "Expert",
+                        "icon": "🟢"
+                    },
+                    {
+                        "name": "Python",
+                        "experience": "1+ years",
+                        "level": "Advanced",
+                        "icon": "🐍"
+                    },
+                    {
+                        "name": "PostgreSQL",
+                        "experience": "2+ years",
+                        "level": "Advanced",
+                        "icon": "🐘"
+                    },
+                    {
+                        "name": "MongoDB",
+                        "experience": "2+ years",
+                        "level": "Intermediate",
+                        "icon": "🍃"
+                    },
+                    {
+                        "name": "GraphQL",
+                        "experience": "2+ years",
+                        "level": "Intermediate",
+                        "icon": "◈"
+                    },
+                    {
+                        "name": "Redis",
+                        "experience": "1+ years",
+                        "level": "Advanced",
+                        "icon": "🔴"
+                    }
+                ]
+            },
+            "devops": {
+                "title": "DevOps & Cloud",
+                "color": "from-chart-5 to-primary",
+                "skills": [
+                    {
+                        "name": "Docker",
+                        "experience": "2+ years",
+                        "level": "Advanced",
+                        "icon": "🐳"
+                    },
+                    {
+                        "name": "AWS",
+                        "experience": "2+ years",
+                        "level": "Advanced",
+                        "icon": "☁️"
+                    },
+                    {
+                        "name": "Kubernetes",
+                        "experience": "2+ years",
+                        "level": "Intermediate",
+                        "icon": "⚙️"
+                    },
+                    {
+                        "name": "CI/CD",
+                        "experience": "3+ years",
+                        "level": "Advanced",
+                        "icon": "🔄"
+                    },
+                    {
+                        "name": "Terraform",
+                        "experience": "1+ years",
+                        "level": "Beginner",
+                        "icon": "🏗️"
+                    },
+                    {
+                        "name": "Git",
+                        "experience": "4+ years",
+                        "level": "Expert",
+                        "icon": "🌿"
+                    }
+                ]
+            },
+            "design": {
+                "title": "Design & UX",
+                "color": "from-primary to-chart-1",
+                "skills": [
+                    {
+                        "name": "Figma",
+                        "experience": "4+ years",
+                        "level": "Advanced",
+                        "icon": "🎨"
+                    },
+                    {
+                        "name": "Prototyping",
+                        "experience": "4+ years",
+                        "level": "Advanced",
+                        "icon": "🔧"
+                    },
+                    {
+                        "name": "User Research",
+                        "experience": "2+ years",
+                        "level": "Intermediate",
+                        "icon": "🔍"
+                    },
+                    {
+                        "name": "Design Systems",
+                        "experience": "3+ years",
+                        "level": "Advanced",
+                        "icon": "📐"
+                    },
+                    {
+                        "name": "Animation",
+                        "experience": "2+ years",
+                        "level": "Intermediate",
+                        "icon": "✨"
+                    }
+                ]
+            }
+        },
+        "tools": [
+            { "name": "VS Code", "category": "Editor" },
+            { "name": "Git", "category": "Version Control" },
+            { "name": "Docker", "category": "Containerization" },
+            { "name": "Figma", "category": "Design" },
+            { "name": "Postman", "category": "API Testing" },
+            { "name": "Jest", "category": "Testing" },
+            { "name": "Cypress", "category": "E2E Testing" },
+            { "name": "Webpack", "category": "Build Tools" },
+            { "name": "Vite", "category": "Build Tools" },
+            { "name": "Prisma", "category": "ORM" },
+            { "name": "Stripe", "category": "Payments" },
+            { "name": "Auth0", "category": "Authentication" }
+        ],
+        "certifications": [
+            {
+                "title": "AWS Certified Solutions Architect",
+                "provider": "Amazon Web Services",
+                "date": "2024",
+                "level": "Professional",
+                "description": "Advanced cloud architecture and solution design on AWS platform",
+                "icon": "☁️",
+                "color": "from-orange-500 to-yellow-500",
+                "verificationUrl": "#"
+            },
+            {
+                "title": "Google Cloud Professional",
+                "provider": "Google Cloud",
+                "date": "2023",
+                "level": "Professional",
+                "description": "Enterprise-grade cloud solutions and infrastructure management",
+                "icon": "🌩️",
+                "color": "from-blue-500 to-cyan-500",
+                "verificationUrl": "#"
+            },
+            {
+                "title": "Certified Kubernetes Administrator",
+                "provider": "Cloud Native Computing Foundation",
+                "date": "2023",
+                "level": "Professional",
+                "description": "Container orchestration and cluster management expertise",
+                "icon": "⚙️",
+                "color": "from-purple-500 to-indigo-500",
+                "verificationUrl": "#"
+            },
+            {
+                "title": "Meta React Specialist",
+                "provider": "Meta (Facebook)",
+                "date": "2024",
+                "level": "Advanced",
+                "description": "Advanced React development patterns and best practices",
+                "icon": "⚛️",
+                "color": "from-cyan-500 to-blue-500",
+                "verificationUrl": "#"
+            }
+        ],
+        "learningGoals": [
+            {
+                "title": "Machine Learning with TensorFlow",
+                "progress": 75,
+                "provider": "Google AI",
+                "estimatedCompletion": "Q2 2024",
+                "icon": "🤖"
+            },
+            {
+                "title": "Advanced System Design",
+                "progress": 45,
+                "provider": "Coursera",
+                "estimatedCompletion": "Q3 2024",
+                "icon": "🏗️"
+            },
+            {
+                "title": "Web3 & Blockchain Development",
+                "progress": 30,
+                "provider": "Ethereum Foundation",
+                "estimatedCompletion": "Q4 2024",
+                "icon": "⛓️"
+            }
+        ]
+    },
+    "projects_section": {
+        "filters": [
+            { "id": "all", "label": "All Projects" },
+            { "id": "web", "label": "Web Apps" },
+            { "id": "mobile", "label": "Mobile" },
+            { "id": "design", "label": "Design Systems" }
+        ],
+        "projects": [
+            {
+                "id": 1,
+                "title": "FinTech Dashboard",
+                "category": "web",
+                "description": "A comprehensive financial analytics platform with real-time data visualization and portfolio management features.",
+                "image": "financial dashboard analytics",
+                "technologies": [
+                    "React",
+                    "TypeScript",
+                    "D3.js",
+                    "Node.js",
+                    "PostgreSQL"
+                ],
+                "stats": {
+                    "users": "50K+",
+                    "performance": "99.9%",
+                    "growth": "+340%"
+                },
+                "year": "2024",
+                "status": "Live",
+                "demoUrl": "https://fintech-demo.example.com",
+                "githubUrl": "https://github.com/alexchen/fintech-dashboard",
+                "featured": true
+            },
+            {
+                "id": 2,
+                "title": "E-Learning Platform",
+                "category": "web",
+                "description": "Interactive learning platform with video streaming, progress tracking, and collaborative features for remote education.",
+                "image": "online learning platform",
+                "technologies": [
+                    "Next.js",
+                    "Prisma",
+                    "WebRTC",
+                    "AWS",
+                    "Stripe"
+                ],
+                "stats": {
+                    "users": "25K+",
+                    "completion": "89%",
+                    "satisfaction": "4.8/5"
+                },
+                "year": "2024",
+                "status": "Live",
+                "demoUrl": "https://elearning-demo.example.com",
+                "githubUrl": "https://github.com/alexchen/elearning-platform",
+                "featured": true
+            },
+            {
+                "id": 3,
+                "title": "Mobile Fitness App",
+                "category": "mobile",
+                "description": "Cross-platform fitness tracking app with AI-powered workout recommendations and social features.",
+                "image": "fitness mobile app",
+                "technologies": [
+                    "React Native",
+                    "Firebase",
+                    "TensorFlow",
+                    "Redux"
+                ],
+                "stats": {
+                    "downloads": "100K+",
+                    "rating": "4.7/5",
+                    "retention": "78%"
+                },
+                "year": "2023",
+                "status": "Live",
+                "demoUrl": "https://fitness-app.example.com",
+                "githubUrl": "https://github.com/alexchen/fitness-app",
+                "featured": false
+            },
+            {
+                "id": 4,
+                "title": "Design System Library",
+                "category": "design",
+                "description": "Comprehensive design system with 50+ components, built for scalability and accessibility across multiple platforms.",
+                "image": "design system components",
+                "technologies": [
+                    "Storybook",
+                    "Figma",
+                    "React",
+                    "Sass",
+                    "TypeScript"
+                ],
+                "stats": {
+                    "components": "50+",
+                    "teams": "12",
+                    "downloads": "10K+"
+                },
+                "year": "2023",
+                "status": "Open Source",
+                "demoUrl": "https://design-system.example.com",
+                "githubUrl": "https://github.com/alexchen/design-system",
+                "featured": false
+            },
+            {
+                "id": 5,
+                "title": "Real Estate Platform",
+                "category": "web",
+                "description": "Modern real estate marketplace with advanced search, virtual tours, and integrated mortgage calculator.",
+                "image": "real estate platform",
+                "technologies": ["Vue.js", "Python", "MapBox", "Elasticsearch"],
+                "stats": {
+                    "listings": "15K+",
+                    "users": "30K+",
+                    "conversion": "12%"
+                },
+                "year": "2023",
+                "status": "Live",
+                "demoUrl": "https://realestate-demo.example.com",
+                "githubUrl": "https://github.com/alexchen/realestate-platform",
+                "featured": false
+            },
+            {
+                "id": 6,
+                "title": "Healthcare Analytics",
+                "category": "web",
+                "description": "HIPAA-compliant healthcare analytics dashboard for hospitals to track patient outcomes and resource utilization.",
+                "image": "healthcare analytics dashboard",
+                "technologies": ["React", "Python", "TensorFlow", "PostgreSQL"],
+                "stats": {
+                    "hospitals": "25+",
+                    "patients": "500K+",
+                    "accuracy": "94%"
+                },
+                "year": "2022",
+                "status": "Enterprise",
+                "demoUrl": "#",
+                "githubUrl": "#",
+                "featured": false
+            }
+        ]
+    }
 }

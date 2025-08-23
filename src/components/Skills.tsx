@@ -3,11 +3,11 @@ import { motion } from 'motion/react';
 import { Card, CardContent } from './ui/card';
 import { Badge } from './ui/badge';
 import { Award, Calendar, ExternalLink, CheckCircle } from 'lucide-react';
-import { skills } from 'data-json'
+import { skills_section } from 'data-json'
 
-const { categories, tools, certifications, learningGoals } = skills
+const { categories, tools, certifications, learningGoals } = skills_section
 
-type SkillCategory = keyof typeof skills.categories;
+type SkillCategory = keyof typeof skills_section.categories;
 
 export function Skills() {
   const [activeCategory, setActiveCategory] = useState<SkillCategory>('frontend');
